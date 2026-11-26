@@ -17,9 +17,9 @@
 
 **BSc (Hons) Computer Systems Engineering** graduate from **ISMT College** (affiliated with the **University of Sunderland, UK**), available for full-time junior software engineering roles.
 
-I architect and ship production React, Node.js and PostgreSQL platforms. I'm the creator of **BlushBook** (a commercial web-to-print SaaS with 30+ physical print orders fulfilled across Nepal), **DevGuard AI** (an autonomous AST + LLM security code-review agent) and **TenderMero** (a procurement intelligence and tender aggregation platform).
+I architect and ship production React, Node.js and PostgreSQL platforms. I'm the creator of **BlushBook** (a commercial web-to-print SaaS with 30+ physical print orders fulfilled across Nepal), **Aasan** (an immersive 3D stadium & cinema ticketing platform with 15,000+ instanced seats rendered at 60 FPS in Three.js/WebGL), **DevGuard AI** (an autonomous AST + LLM security code-review agent) and **TenderMero** (a procurement intelligence and tender aggregation platform).
 
-My foundations: deterministic static analysis (ESLint API / AST), asynchronous AI ingestion pipelines, complex client-side canvas state (Konva.js / Zustand), high-DPI client-side print pipelines (jsPDF at 300 DPI), and relational database indexing (PostgreSQL tsvector / GIN).
+My foundations: complex client-side canvas state (Konva.js / Zustand), high-DPI client-side print pipelines (jsPDF at 300 DPI), real-time 3D WebGL graphics and performance optimization (Three.js / React Three Fiber), deterministic static analysis (ESLint API / AST), asynchronous AI ingestion pipelines, and relational database indexing (PostgreSQL tsvector / GIN).
 
 <br/>
 
@@ -27,9 +27,16 @@ My foundations: deterministic static analysis (ESLint API / AST), asynchronous A
 
 <br/>
 
+<!-- TOP FEATURED PROJECT -->
 <p align="center">
   <a href="https://getblushbook.com"><img src="assets/b-blushbook.svg" width="100%" alt="BlushBook"/></a>
 </p>
+
+<!-- 3D WEBGL PLATFORM -->
+<p align="center">
+  <a href="https://aasan.vercel.app/"><img src="https://img.shields.io/badge/🏟️_Aasan_(आसन)-Interactive_3D_Stadium_%26_Cinema_Ticketing_Platform-dc143c?style=for-the-badge&logo=three.js&logoColor=white" width="100%" height="48" alt="Aasan 3D Ticketing"/></a>
+</p>
+
 <p align="center">
   <a href="https://devguardai-gqng.onrender.com"><img src="assets/b-devguard.svg" width="100%" alt="DevGuard AI"/></a>
 </p>
@@ -46,6 +53,41 @@ My foundations: deterministic static analysis (ESLint API / AST), asynchronous A
 
 <p align="center"><sub>Click any project to open it · Expand below for full case studies</sub></p>
 
+<!-- 1. BLUSHBOOK (AT TOP) -->
+<details open>
+<summary><b>📚 BlushBook — Commercial Web-to-Print Photobook SaaS</b></summary>
+
+A live production web-to-print platform enabling customers across Nepal to design, customize, and order physical photobooks, fulfilling **30+ custom print orders**.
+
+- **Canvas Architecture:** interactive HTML5 Konva.js canvas engine with real-time element transformations, photo pan/zoom cropping geometry, and dynamic snap-alignment guides.
+- **300 DPI Print Pipeline:** in-browser PDF compilation with **jsPDF** producing 300 DPI production-ready PDFs with automated bleed margins and dynamic spine-width calculations.
+- **State & Draft Recovery:** **Zustand** state management with multi-step undo/redo history snapshots and automated draft recovery to prevent data loss in long design sessions.
+- **Cold-Start Elimination:** template loading cut from **~15s to near-instant** by resolving PostgreSQL cold starts through in-memory route caching and pre-bundled static snapshots.
+- **Backend & RBAC:** REST APIs with role-based access control (Admin/User), PostgreSQL data management, and Cloudinary media pipelines.
+
+**Stack:** React · Node.js · Express · PostgreSQL · Konva.js · Zustand · Cloudinary · jsPDF  
+👉 [getblushbook.com](https://getblushbook.com)
+
+</details>
+
+<!-- 2. AASAN (3D WEBGL PLATFORM) -->
+<details>
+<summary><b>🏟️ Aasan (आसन) — Interactive 3D Stadium & Cinema Ticketing Platform</b></summary>
+
+An immersive 3D venue visualization and seat-reservation platform for Nepal (TU Cricket Ground & QFX Cinemas) featuring true eye-level perspective previews before booking.
+
+- **3D Spatial Sightlines:** interactive 3D digital twins of TU Cricket Ground (15,000+ instanced seats) and cinema auditoriums with smooth lerped camera swoops to exact seat eye-coordinates.
+- **High-Performance WebGL Engine:** cut draw calls by **80% (904 to 175)** via geometry batching, seat LODs, raycast gating, and an adaptive DPR regulator sustaining **60 FPS** on throttled mobile.
+- **Demand Render Loop & Zero Leaks:** invalidation-driven frameloop and verified zero Three.js memory leaks across 10 consecutive venue switches through complete buffer/texture disposal.
+- **Local Ticketing & Offline Passes:** 5-minute hold timer, simulated Nepali wallets (**eSewa**, **Khalti**, **Fonepay**, **IME Pay**), and client-side vector A4 PDF / PNG pass generator with embedded Devanagari typography.
+- **Universal Accessibility:** short URL deep-linking (`/stadium/:venue/:stand/:block/:seat`), bilingual i18n (English/नेपाली), and an automated 2D SVG accessible fallback for low-end hardware.
+
+**Stack:** React 18 · TypeScript · Three.js · React Three Fiber · Zustand · Tailwind CSS · jsPDF  
+👉 [Live Demo](https://aasan.vercel.app/) · [GitHub](https://github.com/surajshah20/aasan)
+
+</details>
+
+<!-- 3. DEVGUARD AI -->
 <details>
 <summary><b>🛡️ DevGuard AI — Autonomous Code Review & Security Analysis Agent</b></summary>
 
@@ -57,27 +99,12 @@ A full-stack security review agent combining deterministic AST static analysis w
 - **Automated Patch Delivery:** generates unified git diff patches (`.patch`) applied instantly via `git apply`.
 - **CI & Automated Tests:** dark-theme dashboard with severity distribution bars, filtering and markdown reports, backed by **44 automated tests** and a GitHub Actions CI workflow.
 
-**Stack:** Node.js · Express · React · Vite · Google Gemini API · ESLint API · Zod · Octokit
+**Stack:** Node.js · Express · React · Vite · Google Gemini API · ESLint API · Zod · Octokit  
 👉 [Live Demo](https://devguardai-gqng.onrender.com)
 
 </details>
 
-<details>
-<summary><b>📚 BlushBook — Commercial Web-to-Print Photobook SaaS</b></summary>
-
-A live production web-to-print platform enabling customers across Nepal to design, customize, and order physical photobooks, fulfilling **30+ custom print orders**.
-
-- **Canvas Architecture:** interactive HTML5 Konva.js canvas engine with real-time element transformations, photo pan/zoom cropping geometry, and dynamic snap-alignment guides.
-- **300 DPI Print Pipeline:** in-browser PDF compilation with **jsPDF** producing 300 DPI production-ready PDFs with automated bleed margins and dynamic spine-width calculations.
-- **State & Draft Recovery:** **Zustand** state management with multi-step undo/redo history snapshots and automated draft recovery to prevent data loss in long design sessions.
-- **Cold-Start Elimination:** template loading cut from **~15s to near-instant** by resolving PostgreSQL cold starts through in-memory route caching and pre-bundled static snapshots.
-- **Backend & RBAC:** REST APIs with role-based access control (Admin/User), PostgreSQL data management, and Cloudinary media pipelines.
-
-**Stack:** React · Node.js · Express · PostgreSQL · Konva.js · Zustand · Cloudinary · jsPDF
-👉 [getblushbook.com](https://getblushbook.com)
-
-</details>
-
+<!-- 4. TENDERMERO -->
 <details>
 <summary><b>🏛️ TenderMero — Centralized Procurement & Tender Intelligence Platform</b></summary>
 
@@ -89,11 +116,12 @@ An institutional-grade tender aggregation platform for Nepal, collecting, standa
 - **Server-State Caching:** React 18 dashboard with **TanStack Query v5** for intelligent caching, background revalidation, instant sector filtering, and personal watchlist tracking.
 - **Production Security:** hybrid authentication (JWT + rotating `httpOnly` refresh cookies with cross-site `SameSite=None`), rate limiting, and role-based access control (Admin/Bidder).
 
-**Stack:** React 18 · Node.js · Express · PostgreSQL · TanStack Query · Firecrawl · Claude AI · Neon · Vite
+**Stack:** React 18 · Node.js · Express · PostgreSQL · TanStack Query · Firecrawl · Claude AI · Neon · Vite  
 👉 [Live Demo](https://tender-mero.vercel.app/) · [GitHub](https://github.com/surajshah20/TenderMero)
 
 </details>
 
+<!-- 5. EXPLOREHIMALAYA -->
 <details>
 <summary><b>🏔️ ExploreHimalaya — Trekking Booking Platform</b></summary>
 
@@ -102,11 +130,12 @@ End-to-end trekking booking application with destination pages, interactive book
 - **Booking Workflows:** destination browsing, itinerary selection, and multi-tier package reservation workflows.
 - **REST Architecture:** RESTful endpoints handling package details, user inquiries, and booking transactions backed by PostgreSQL.
 
-**Stack:** React · Node.js · Express · PostgreSQL · REST APIs
+**Stack:** React · Node.js · Express · PostgreSQL · REST APIs  
 👉 [Live Demo](https://explorehimalaya.vercel.app) · [GitHub](https://github.com/surajshah20/explorehimalaya)
 
 </details>
 
+<!-- 6. PRIMETRADE -->
 <details>
 <summary><b>💹 PrimeTrade — Full-Stack Trading Platform</b></summary>
 
@@ -115,11 +144,12 @@ Trading platform backend and React dashboard with JWT authentication, role-based
 - **Authentication & RBAC:** secure token signing, bcrypt password encryption, and middleware guards safeguarding trader and admin operations.
 - **Transactional Reliability:** protected RESTful endpoints backed by PostgreSQL with transactional integrity.
 
-**Stack:** React · Node.js · Express · PostgreSQL · JWT
+**Stack:** React · Node.js · Express · PostgreSQL · JWT  
 👉 [GitHub](https://github.com/surajshah20/primetrade-backend)
 
 </details>
 
+<!-- 7. AI-SOLUTIONS -->
 <details>
 <summary><b>🤖 AI-Solutions — AI Startup Platform & CMS (Capstone)</b></summary>
 
@@ -128,11 +158,12 @@ Full-stack academic capstone project featuring a custom content management syste
 - **Admin CMS:** secure CMS with full CRUD capabilities, bcrypt password encryption, and session authentication.
 - **Rigorous Verification:** validated reliability and edge-case resilience through **58 documented black-box test cases**.
 
-**Stack:** Node.js · Express · PostgreSQL · EJS · bcrypt
+**Stack:** Node.js · Express · PostgreSQL · EJS · bcrypt  
 👉 [GitHub](https://github.com/surajshah20/ai-solutions)
 
 </details>
 
+<!-- 8. LEDGER -->
 <details>
 <summary><b>💰 Ledger — Finance & Expense Analytics Dashboard</b></summary>
 
@@ -141,7 +172,7 @@ A responsive personal finance dashboard featuring balance analytics, transaction
 - **Reactive State Engine:** lightweight reactive state store in vanilla JS with localStorage, keeping UI and data in sync without a third-party framework.
 - **Data Visualization:** Chart.js to visualize cash-flow dynamics, spending distribution, and real-time balance trends.
 
-**Stack:** Vanilla JavaScript (ES6+) · HTML5 · CSS3 · Chart.js
+**Stack:** Vanilla JavaScript (ES6+) · HTML5 · CSS3 · Chart.js  
 👉 [Live Demo](https://finance-dashboardui.netlify.app/) · [GitHub](https://github.com/surajshah20/finance-dashboard)
 
 </details>
@@ -159,7 +190,7 @@ A responsive personal finance dashboard featuring balance analytics, transaction
 <img src="assets/t-stack.svg" width="100%"/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,html,css,tailwind,nodejs,express,nextjs,postgresql,prisma,mongodb,vercel,githubactions,git,github,postman,figma&perline=10" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,html,css,tailwind,threejs,nodejs,express,nextjs,postgresql,prisma,mongodb,vercel,githubactions,git,github,postman,figma&perline=10" />
 </p>
 
 <br/>
