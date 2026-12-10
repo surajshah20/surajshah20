@@ -17,7 +17,7 @@
 
 **BSc (Hons) Computer Systems Engineering** graduate from **ISMT College** (affiliated with the **University of Sunderland, UK**), available for full-time junior software engineering roles.
 
-I architect and ship production React, Node.js and PostgreSQL platforms. I'm the creator of **BlushBook** (a commercial web-to-print SaaS with 30+ physical print orders fulfilled across Nepal), **Aasan** (an immersive 3D stadium & cinema ticketing platform with 15,000+ instanced seats rendered at 60 FPS in Three.js/WebGL), **DevGuard AI** (an autonomous AST + LLM security code-review agent) and **TenderMero** (a procurement intelligence and tender aggregation platform).
+I architect and ship production React, Node.js and PostgreSQL platforms. I'm the creator of **BlushBook** (a commercial web-to-print SaaS with 30+ physical print orders fulfilled across Nepal), **Agency OS** (a multi-tenant B2B SaaS platform for digital marketing agencies), **Aasan** (an immersive 3D stadium & cinema ticketing platform with 15,000+ instanced seats rendered at 60 FPS in Three.js/WebGL), **DevGuard AI** (an autonomous AST + LLM security code-review agent) and **TenderMero** (a procurement intelligence and tender aggregation platform).
 
 My foundations: complex client-side canvas state (Konva.js / Zustand), high-DPI client-side print pipelines (jsPDF at 300 DPI), real-time 3D WebGL graphics and performance optimization (Three.js / React Three Fiber), deterministic static analysis (ESLint API / AST), asynchronous AI ingestion pipelines, and relational database indexing (PostgreSQL tsvector / GIN).
 
@@ -30,6 +30,11 @@ My foundations: complex client-side canvas state (Konva.js / Zustand), high-DPI 
 <p align="center">
   <a href="https://getblushbook.com"><img src="assets/b-blushbook.svg" width="100%" alt="BlushBook"/></a>
 </p>
+<!-- Uncomment once assets/b-agencyos.svg is created:
+<p align="center">
+  <a href="https://campaign-management-system-silk.vercel.app/"><img src="assets/b-agencyos.svg" width="100%" alt="Agency OS"/></a>
+</p>
+-->
 <p align="center">
   <a href="https://aasan.vercel.app/"><img src="assets/b-aasan.svg" width="100%" alt="Aasan 3D Ticketing"/></a>
 </p>
@@ -62,6 +67,22 @@ A live production web-to-print platform enabling customers across Nepal to desig
 
 **Stack:** React · Node.js · Express · PostgreSQL · Konva.js · Zustand · Cloudinary · jsPDF  
 👉 [getblushbook.com](https://getblushbook.com)
+
+</details>
+
+<details>
+<summary><b>🏢 Agency OS — Multi-Tenant SaaS Platform for Digital Marketing Agencies</b></summary>
+
+A full-stack, multi-tenant B2B SaaS platform unifying client CRM, campaign orchestration, content approvals, ad spend analytics, and team operations into a single workspace.
+
+- **Multi-Tenant Isolation & Workspace Switching:** backend-enforced tenant boundaries (`x-agency-id` scoping across all Prisma queries) allowing users to belong to and switch between multiple isolated agency workspaces without re-authenticating.
+- **Granular RBAC (7 Personas):** policy-based access control enforced in Express middleware across *Agency Owner*, *Admin*, *Campaign Manager*, *Designer*, *Content Writer*, *Marketing Executive*, and restricted *External Client* roles.
+- **Campaigns & 5-Column Kanban:** multi-platform campaign lifecycle (`DRAFT` → `ACTIVE` → `COMPLETED`) paired with an interactive Kanban task board, detail side panels, and threaded team comments.
+- **Content Studio & Client Approval Portal:** immutable creative version history (`V1` → `V2`) and an isolated external portal where brand clients preview assets and click *Approve* or *Request Changes*.
+- **SaaS Billing, Quotas & Production Stack:** subscription tier enforcement (*Starter / Growth / Enterprise*), multi-currency support (NPR, USD, EUR, GBP, INR), hybrid JWT + `httpOnly` cookie auth, and responsive mobile drawer navigation.
+
+**Stack:** React 18 · TypeScript · Vite · Tailwind CSS · TanStack Query · Node.js · Express · PostgreSQL (Neon) · Prisma ORM · Zod  
+👉 [Live Demo](https://campaign-management-system-silk.vercel.app/) · [GitHub](https://github.com/surajshah20/campaign-management-system)
 
 </details>
 
