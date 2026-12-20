@@ -5,7 +5,7 @@
 <p align="center">
   <a href="mailto:suraj27227@gmail.com"><img src="https://img.shields.io/badge/Email-suraj27227%40gmail.com-ff7a45?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/surajshahcs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://surajkumarsah.com.np/"><img src="https://img.shields.io/badge/Portfolio-View_site-2b3340?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://surajkumars.com.np/"><img src="https://img.shields.io/badge/Portfolio-View_site-2b3340?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="https://github.com/surajshah20"><img src="https://img.shields.io/badge/GitHub-surajshah20-2b3340?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
