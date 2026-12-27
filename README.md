@@ -38,6 +38,9 @@ I'm looking for a **full-time junior developer role or an onsite internship in K
   <a href="https://basta-pi.vercel.app/"><img src="assets/b-basta.svg" width="100%" alt="Basta, an interactive school shop concept"/></a>
 </p>
 <p align="center">
+  <a href="https://ukalo-pi.vercel.app/"><img src="assets/b-ukalo.svg" width="100%" alt="Ukalo, a trek booking concept with a live WebGL map"/></a>
+</p>
+<p align="center">
   <a href="https://campaign-management-system-silk.vercel.app/"><img src="assets/b-agencyos.svg" width="100%" alt="Agency OS"/></a>
 </p>
 <p align="center">
@@ -94,6 +97,23 @@ A school shop told as one evening. You name the bag, sharpen a pencil, fill the 
 
 **Stack:** JavaScript · GSAP · Canvas · Vite · Blender · Playwright · axe-core
 [Live demo](https://basta-pi.vercel.app/) · [GitHub](https://github.com/surajshah20/basta)
+
+</details>
+
+<details>
+<summary><b>Ukalo (उकालो)</b> · trek booking concept in WebGL · 2026</summary>
+
+<br/>
+
+Trek sites sell the photograph, but how high you sleep decides how many days you need. Ukalo makes height the first question: pick an altitude and see which of four treks in Nepal reach it. It's a RASH Studio concept, so nothing is booked or charged. Design by Sagar Shah, build by me.
+
+- **A real map, drawn live.** The terrain is measured elevation data. WebGL2 draws the contours, shading and colour in real time.
+- **Paced by a rule.** Above 3,000 m, no night is more than 500 m higher than the last. The test run fails if an itinerary breaks that.
+- **No libraries on the page.** No UI, map or animation library. All the JavaScript is about 20 KB gzipped.
+- **Tested end to end.** Playwright checks the ruler, filters, booking form and layouts, including keyboard use.
+
+**Stack:** JavaScript · WebGL2 · GLSL · Vite · Python · Playwright · axe-core
+[Live demo](https://ukalo-pi.vercel.app/) · [GitHub](https://github.com/surajshah20/ukalo)
 
 </details>
 
@@ -176,7 +196,7 @@ Public procurement notices from the PPMO and e-GP portals, collected into one se
 
 A two-person studio I run with my brother Sagar Shah. He designs, I build, and we take an idea from first sketch to a live site.
 
-- **[Ukalo](https://rashstudio.in/concepts/ukalo/):** a trek booking concept. The contour map is real elevation data drawn live in WebGL, and a check keeps itineraries within a 500 m nightly climb.
+- **[Ukalo](https://ukalo-pi.vercel.app/):** a trek booking concept with a live WebGL map of real elevation data.
 - **[Jal](https://rashstudio.in/concepts/jal/):** a paper mill concept site in hand-written WebGL.
 - **[Manzil](https://rashstudio.in/concepts/manzil/):** a lunch carrier concept driven by a 3D model with real dimensions.
 
