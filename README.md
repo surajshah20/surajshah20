@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/metrics.svg" width="100%" alt="55+ print orders, 15,000+ 3D seats at 60 FPS, 80% fewer draw calls, 44 automated tests"/>
+  <img src="assets/metrics.svg" width="100%" alt="55+ print orders, 17,592-seat 3D ground, 40 homes to explore, 44 automated tests"/>
 </p>
 
 <br/>
 
 Hi, I'm Suraj. I'm a full-stack developer in Kathmandu with a BSc (Hons) in Computer Systems Engineering from ISMT College (University of Sunderland). My results are out and the certificate is waiting on convocation.
 
-I mostly build with **React, Node.js and PostgreSQL**, and I like projects that end with something real. A customer gets a printed photobook. A 15,000-seat stadium runs at 60 FPS on a throttled phone. A security scanner hands you a patch you can `git apply`.
+I mostly build with **React, Node.js and PostgreSQL**, and I like projects that end with something real. A customer gets a printed photobook. A cinema seat can be tried before it is booked. A security scanner hands you a patch you can `git apply`.
 
 The one I'm proudest of is **[BlushBook](https://getblushbook.com)**, a web-to-print photobook shop I founded in January 2026. People across Nepal design a book in the browser and order it, and it has made **NPR 1,03,188 in sales with 55+ books delivered** so far. Running something live with real customers taught me more about auth, order flows and "why is this slow" than any coursework did.
 
@@ -39,6 +39,12 @@ I'm looking for a **full-time junior developer role or an onsite internship in K
 </p>
 <p align="center">
   <a href="https://ukalo-pi.vercel.app/"><img src="assets/b-ukalo.svg" width="100%" alt="Ukalo, a trek booking concept with a live WebGL map"/></a>
+</p>
+<p align="center">
+  <a href="https://manzil-beryl.vercel.app/"><img src="assets/b-manzil.svg" width="100%" alt="Manzil, a lunch carrier concept"/></a>
+</p>
+<p align="center">
+  <a href="https://aangan-two-iota.vercel.app/"><img src="assets/b-aangan.svg" width="100%" alt="Aangan, a courtyard tower concept"/></a>
 </p>
 <p align="center">
   <a href="https://campaign-management-system-silk.vercel.app/"><img src="assets/b-agencyos.svg" width="100%" alt="Agency OS"/></a>
@@ -136,21 +142,50 @@ One workspace for client CRM, campaigns, content approvals, ad spend analytics a
 </details>
 
 <details>
-<summary><b>Aasan (आसन)</b> · 3D stadium and cinema ticketing</summary>
+<summary><b>Aasan (आसन)</b> · cinema and cricket seat booking concept</summary>
 
 <br/>
 
-Pick a seat at the TU Cricket Ground or a QFX cinema and see the view from that exact seat before you book.
+Sit in the seat before you buy it. A RASH Studio concept: the films, hall and match are made up, and no money is taken.
 
-- **Eye-level previews.** 3D models of the stadium (15,000+ instanced seats) and the auditoriums, with the camera gliding to the seat you picked.
-- **Performance work, with numbers.** Draw calls went from 904 to 175 (-80%) using geometry batching, seat LODs, raycast gating and an adaptive DPR regulator. It holds 60 FPS on a throttled mobile.
-- **No leaks.** Rendering is on-demand, and I checked for zero Three.js memory leaks across 10 venue switches by disposing every buffer and texture.
-- **Ticketing that feels local.** A 5-minute seat hold, simulated eSewa, Khalti, Fonepay and IME Pay, and A4 PDF / PNG passes generated in the browser with Devanagari text.
-- **Reachable by everyone.** Deep links like `/stadium/:venue/:stand/:block/:seat`, English and नेपाली, and a 2D SVG fallback for weak hardware.
-- **Small joke in the stadium:** the ad boards around the pitch say *blushbook*.
+- **A view from your seat.** A 418-seat cinema hall and a 17,592-seat cricket ground, lit in Blender.
+- **No double booking.** A seat is held for ten minutes, and the database refuses a second hold on it.
+- **Payments checked on the server.** An order counts only when eSewa or Khalti confirms it. Tested against stand-ins, not real merchant accounts.
+- **Tickets.** A signed code that opens the door once.
 
-**Stack:** React 18 · TypeScript · Three.js · React Three Fiber · Zustand · Tailwind CSS · jsPDF
+**Stack:** JavaScript · Three.js · Vite · Node.js · SQLite / PostgreSQL · Blender
 [Live demo](https://aasan.vercel.app/) · [GitHub](https://github.com/surajshah20/aasan)
+
+</details>
+
+<details>
+<summary><b>Manzil (मंज़िल)</b> · lunch carrier concept · 2026</summary>
+
+<br/>
+
+An invented product, designed as a small building: each tier is a storey. A RASH Studio concept, not for sale.
+
+- **Modelled first.** The carrier is a 3D model with real dimensions, and every picture is rendered from it.
+- **Scroll to unstack, then build your own** from two to five storeys.
+
+**Stack:** React · GSAP · Motion · Vite · Blender
+[Live demo](https://manzil-beryl.vercel.app/) · [GitHub](https://github.com/surajshah20/manzil)
+
+</details>
+
+<details>
+<summary><b>Aangan (आँगन)</b> · courtyard tower concept · 2026</summary>
+
+<br/>
+
+Forty homes to buy or rent above Phewa Lake, each with its own courtyard and tree. A RASH Studio concept: the building and prices are invented.
+
+- **Turn the tower** through day, dusk and night, then fly to any floor.
+- **Walk the show home**, with eight places to look all round.
+- **Real ground.** The hills and lake are shaped from open elevation data.
+
+**Stack:** JavaScript · WebGL · Vite · Blender
+[Live demo](https://aangan-two-iota.vercel.app/) · [GitHub](https://github.com/surajshah20/aangan)
 
 </details>
 
@@ -198,7 +233,9 @@ A two-person studio I run with my brother Sagar Shah. He designs, I build, and w
 
 - **[Ukalo](https://ukalo-pi.vercel.app/):** a trek booking concept with a live WebGL map of real elevation data.
 - **[Jal](https://rashstudio.in/concepts/jal/):** a paper mill concept site in hand-written WebGL.
-- **[Manzil](https://rashstudio.in/concepts/manzil/):** a lunch carrier concept driven by a 3D model with real dimensions.
+- **[Manzil](https://manzil-beryl.vercel.app/):** a lunch carrier concept driven by a 3D model with real dimensions.
+- **[Aangan](https://aangan-two-iota.vercel.app/):** a courtyard tower above Phewa Lake that you can walk into.
+- **[Aasan](https://aasan.vercel.app/):** cinema and cricket seats you can sit in before you buy.
 
 **Stack:** WebGL · GLSL · JavaScript · React · GSAP
 [rashstudio.in](https://rashstudio.in)
