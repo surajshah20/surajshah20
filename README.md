@@ -19,7 +19,9 @@ Hi, I'm Suraj. I'm a full-stack developer in Kathmandu with a BSc (Hons) in Comp
 
 I mostly build with **React, Node.js and PostgreSQL**, and I like projects that end with something real. A customer gets a printed photobook. A 15,000-seat stadium runs at 60 FPS on a throttled phone. A security scanner hands you a patch you can `git apply`.
 
-The one I'm proudest of is **[BlushBook](https://getblushbook.com)**, a web-to-print photobook shop I founded in January 2026. People across Nepal design a book in the browser and order it, and it's fulfilled **55+ print orders** so far. Running something live with real customers taught me more about auth, order flows and "why is this slow" than any coursework did.
+The one I'm proudest of is **[BlushBook](https://getblushbook.com)**, a web-to-print photobook shop I founded in January 2026. People across Nepal design a book in the browser and order it, and it has made **NPR 1,03,188 in sales with 55+ books delivered** so far. Running something live with real customers taught me more about auth, order flows and "why is this slow" than any coursework did.
+
+I also co-run **[RASH Studio](https://rashstudio.in)**, a two-person design and development studio, with my brother Sagar. He designs, I build.
 
 I'm looking for a **full-time junior developer role or an onsite internship in Kathmandu**. The fastest way to reach me is [email](mailto:suraj27227@gmail.com).
 
@@ -33,6 +35,9 @@ I'm looking for a **full-time junior developer role or an onsite internship in K
   <a href="https://getblushbook.com"><img src="assets/b-blushbook.svg" width="100%" alt="BlushBook"/></a>
 </p>
 <p align="center">
+  <a href="https://basta-pi.vercel.app/"><img src="assets/b-basta.svg" width="100%" alt="Basta, an interactive school shop concept"/></a>
+</p>
+<p align="center">
   <a href="https://campaign-management-system-silk.vercel.app/"><img src="assets/b-agencyos.svg" width="100%" alt="Agency OS"/></a>
 </p>
 <p align="center">
@@ -43,6 +48,9 @@ I'm looking for a **full-time junior developer role or an onsite internship in K
 </p>
 <p align="center">
   <a href="https://tender-mero.vercel.app/"><img src="assets/b-tendermero.svg" width="100%" alt="TenderMero"/></a>
+</p>
+<p align="center">
+  <a href="https://rashstudio.in"><img src="assets/b-rash.svg" width="100%" alt="RASH Studio, a two-person design and development studio"/></a>
 </p>
 
 <p align="center">
@@ -69,6 +77,23 @@ A photobook editor that runs in the browser, with a real shop behind it. You des
 
 **Stack:** React · Node.js · Express · PostgreSQL · Konva.js · Zustand · Cloudinary · jsPDF
 [getblushbook.com](https://getblushbook.com)
+
+</details>
+
+<details>
+<summary><b>Basta</b> · interactive school shop concept · Dec 2026</summary>
+
+<br/>
+
+A school shop told as one evening. You name the bag, sharpen a pencil, fill the tin and cover the books, then hang it up for the morning. It's a concept, so nothing is sold or charged.
+
+- **The basket is the product.** No cart page. You drag or tap things into a pencil tin and the total updates as they land. Class 1, 6 and 10 each get their own shelf, books and prices.
+- **3D objects, no 3D engine.** The objects were modelled and rendered in Blender, then delivered as images. The pencil turns through 24 frames on a canvas, and all the JavaScript is 36 KB gzipped.
+- **Playable without a mouse.** The tin, the books and the hold-to-pack button all work from the keyboard, and reduced motion is respected.
+- **Tested from first scene to last.** Playwright plays through the shop at four screen sizes looking for overlaps, cut-off text and small buttons, and axe-core checks each scene up to packing.
+
+**Stack:** JavaScript · GSAP · Canvas · Vite · Blender · Playwright · axe-core
+[Live demo](https://basta-pi.vercel.app/) · [GitHub](https://github.com/surajshah20/basta)
 
 </details>
 
@@ -122,7 +147,7 @@ Point it at a GitHub repo. Static analysis finds the problems, Google Gemini exp
 - **Tested:** 44 automated tests and a GitHub Actions CI workflow.
 
 **Stack:** Node.js · Express · React · Vite · Google Gemini API · ESLint API · Zod · Octokit
-[Live demo](https://devguardai-gqng.onrender.com)
+[Live demo](https://devguardai-gqng.onrender.com) · [GitHub](https://github.com/surajshah20/devguardai)
 
 </details>
 
@@ -141,6 +166,22 @@ Public procurement notices from the PPMO and e-GP portals, collected into one se
 
 **Stack:** React 18 · Node.js · Express · PostgreSQL · TanStack Query · Firecrawl · Claude API · Neon · Vite
 [Live demo](https://tender-mero.vercel.app/) · [GitHub](https://github.com/surajshah20/TenderMero)
+
+</details>
+
+<details>
+<summary><b>RASH Studio</b> · design and development studio · 2026 to now</summary>
+
+<br/>
+
+A two-person studio I run with my brother Sagar Shah. He designs, I build, and we take an idea from first sketch to a live site.
+
+- **[Ukalo](https://rashstudio.in/concepts/ukalo/):** a trek booking concept. The contour map is real elevation data drawn live in WebGL, and a check keeps itineraries within a 500 m nightly climb.
+- **[Jal](https://rashstudio.in/concepts/jal/):** a paper mill concept site in hand-written WebGL.
+- **[Manzil](https://rashstudio.in/concepts/manzil/):** a lunch carrier concept driven by a 3D model with real dimensions.
+
+**Stack:** WebGL · GLSL · JavaScript · React · GSAP
+[rashstudio.in](https://rashstudio.in)
 
 </details>
 
